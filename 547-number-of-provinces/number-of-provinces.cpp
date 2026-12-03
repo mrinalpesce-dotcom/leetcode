@@ -10,7 +10,6 @@ public:
         }
     }
 }
-
     int findCircleNum(vector<vector<int>>& isConnected) {
         int n=isConnected.size();
 
